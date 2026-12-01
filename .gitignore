@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Veritabanı ve veri
+data/*.db
+data/*.db-*
+data/*.sqlite
+data/*.sqlite-*
+data/shots/
+data/*.log
+
+# Node / Next.js
+web/node_modules/
+web/.next/
+web/out/
+web/.turbo/
+# Next.js tarafından üretilir ve .next tiplerine bağlıdır
+web/next-env.d.ts
+
+# Ortam değişkenleri
+.env
+.env.local
+.env.*.local
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+*.log
+
+# Yerel çalışma verileri (DB, log, ekran görüntüleri)
+data/
